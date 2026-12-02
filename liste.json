@@ -1,5 +1,125 @@
 [
     {
+        "id": "9c98292989",
+        "kategori": "Anime",
+        "baslik": "Crunchyroll; Attack on Titan, Jujutsu Kaisen, Naruto, Bleach, Black Clover, Haikyu!! ve çok daha fazla mangayı Hindistan'a getiriyor.",
+        "ozet": "Crunchyroll bugün, dijital kütüphanesini genişleterek 7 Aralık tarihinde Hindistan’da Kodansha USA Publishing, Square Enix ve VIZ Media'dan 60'tan fazla eseri yayına alacağını duyurdu. Bu yeni eklemelerle birlikte uluslararası dijital kütüphane daha da büyüyecek....",
+        "resim": "https://animehunch.com/wp-content/uploads/2026/12/1-500x281.jpg",
+        "kaynak": "AnimeHunch",
+        "tarih": "1 Aralık 2026",
+        "link": "https://animehunch.com/crunchyroll-brings-aot-jjk-naruto-bleach-black-clover-haikyu-more-manga-to-india/"
+    },
+    {
+        "id": "d558d6f2b9",
+        "kategori": "Anime",
+        "baslik": "Fire Emblem: Fortune's Weave Oyun İncelemesi",
+        "ozet": "Fire Emblem: Fortune’s Weave her şeyi yapıyor... bir tek onu oynamamı istemem sağlamak dışında....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/game-review/243637/fortune-s-weave-header-image.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/review/game/nintendo-switch-2/fire-emblem/fortune-weave/.243637"
+    },
+    {
+        "id": "06ff4e78ca",
+        "kategori": "Anime",
+        "baslik": "# I'm Looking For a Zombie ‒ 8. Bölüm",
+        "ozet": "Oldukça temel bir bölüm olsa da, bu bölümün aynı zamanda tatlı olduğunu düşünmediğimi söylersem yalan söylemiş olurum....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGE/cms/episode-review.5/244343/vlcsnap-2026-11-30-17h17m03s757.png.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-8/.244343"
+    },
+    {
+        "id": "4393dba857",
+        "kategori": "Anime",
+        "baslik": "Girl Crush TV Anime'si, Pine Jam'deki Ana Ekibini Duyurdu",
+        "ozet": "Flower and Asura'dan Ayumu Uwano, BEASTARS'ın senaristi Nanami Higuchi tarafından kaleme alınan, K-pop temalı hikayenin yönetmenliğini üstleniyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/news.10/244413/00000001-2.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-02/girl-crush-tv-anime-unveils-main-staff-at-pine-jam/.244413"
+    },
+    {
+        "id": "da8172f1cd",
+        "kategori": "Anime",
+        "baslik": "2026 Yılının En Çok Satan 10 Light Novel'ı, Sıralı Liste",
+        "ozet": "2026 yılının en çok satan light novel serilerinin birçoğunun, aynı yıl içerisinde oldukça başarılı anime sezonlarına sahip olması bir tesadüf değil....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/the-apothecary-diaries-light-novel-vol-1-art.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cbr.com/bestselling-light-novels-2026/"
+    },
+    {
+        "id": "9db97fff3f",
+        "kategori": "Anime",
+        "baslik": "Solo Leveling: Ragnarok 3. Sezon, bugüne kadarki en iyi bölümüyle geri dönüyor.",
+        "ozet": "Solo Leveling devam serisi webtoon'unun 75. bölümü, bir şekilde serinin şimdiye kadarki hem en duygusal hem de en aksiyon dolu bölümlerinden biri olmayı başarıyor....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/edd4f127-84bc-4c1b-9344-548d93adcada.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cbr.com/solo-leveling-ragnarok-webtoon-chapter-75-manhwa-best-episode/"
+    },
+    {
+        "id": "c2ad83f180",
+        "kategori": "Anime",
+        "baslik": "Frieren, belirsiz süreli aradan 2027 yılında döneceğini resmen doğruladı.",
+        "ozet": "Frieren: Beyond Journey's End, belirsiz süreli aradan sonra önümüzdeki yıl resmen geri dönüyor; üstelik zamanlaması da oldukça manidar....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/03/frieren-holding-her-staff-while-staring-with-a-pleasant-expression-in-frieren-anime.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cbr.com/frieren-manga-hiatus-return-2027/"
+    },
+    {
+        "id": "4c2c8a56ea",
+        "kategori": "Çizgi Film",
+        "baslik": "Karenin Kalp Atışı: SJSU MDes Topluluğu Yapay Zeka, Beceri, Ruh ve Hikaye Anlatıcılığı Üzerine Düşünüyor",
+        "ozet": "San José State Master of Design in Animation programındaki öğrenciler ve öğretim üyeleri; yapay zeka, mentorluk ve öğrencilerin sıfırdan film yapımı sürecinde neler öğrendikleri üzerine değerlendirmelerde bulunuyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/11/HEADLINE-IMAGE.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/sponsored-by-san-jose-state-university/animation-students-masters-269744.html"
+    },
+    {
+        "id": "bc12ab0f2f",
+        "kategori": "Çizgi Film",
+        "baslik": "Laika, Wallace and Gromit’in yaratıldığı Birleşik Krallık’taki okul National Film and Television School bünyesinde bir stop-motion stüdyosu açıyor.",
+        "ozet": "Bu iş birliği, bir animasyon mezunu için Oregon'da üç aylık ücretli bir staj programını ve bir Laika animatörü için yıllık Birleşik Krallık misafir sanatçı programını kapsıyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Laika-NFTS.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/schools/laika-national-film-and-television-school-269947.html"
+    },
+    {
+        "id": "5bfab80d47",
+        "kategori": "Çizgi Film",
+        "baslik": "Netflix, izlenme oranlarının üç katına çıkmasının ardından anime yapımlarına özel bir bölüm ve aylık \"En İyi 10\" listeleri hazırladı.",
+        "ozet": "Netflix üyelerinin neredeyse yarısı geçtiğimiz yıl anime izledi; 'Cyberpunk: Edgerunners 2' ve 'Demon Slayer' ise Ekim ayı sıralamasında zirvede yer aldı....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Netflix-Anime.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/anime/netflix-anime-hub-top-10-chart-269930.html"
+    },
+    {
+        "id": "a11a9fe8ea",
+        "kategori": "Çizgi Film",
+        "baslik": "GO-N Productions Bağımsızlığına Yeniden Kavuştu",
+        "ozet": "Paris merkezli animasyon stüdyosu GO-N Productions, kontrolü yeniden ele alarak tekrar bağımsız bir stüdyo olarak yoluna devam edeceğini duyurdu. 2004 yılında kurulan GO-N, 2023 yılında Federation Studios bünyesine katılmıştı. Federation'ın canlı aksiyon yapımlara odaklanma kararı almasıyla birlikte, GO-N artık kendi bağımsız kimliğine geri dönüyor....",
+        "resim": "",
+        "kaynak": "AnimationMagazine",
+        "tarih": "2 Aralık 2026",
+        "link": "https://www.animationmagazine.net/2026/12/go-n-productions-regains-its-independence/"
+    },
+    {
+        "id": "fe894f4d12",
+        "kategori": "Çizgi Film",
+        "baslik": "‘Mog’s Bad Thing’ Resmi Fragmanı, Channel 4’un Noel Kedisini Ortaya Çıkarıyor",
+        "ozet": "Channel 4, Judith Kerr'in aynı adlı resimli kitabından Lupus Films tarafından uyarlanan, el çizimi animasyon Mog’s Bad Thing'in fragmanını yayınladı. Film, bu Noel'de Channel 4 ekranlarında izleyiciyle buluşacak. Yayın saatiyle ilgili detaylar ise önümüzdeki hafta kesinleşecek....",
+        "resim": "",
+        "kaynak": "AnimationMagazine",
+        "tarih": "30 Kasım 2026",
+        "link": "https://www.animationmagazine.net/2026/11/mogs-bad-thing-official-trailer-lets-channel-4s-christmas-cat-out-of-the-box/"
+    },
+    {
         "id": "39d6ce8347",
         "kategori": "Anime",
         "baslik": "Higurashi'nin yaratıcısından gelen kült korku serisi, 17 yılın ardından yeni bir anime ile ekranlara dönüyor.",
