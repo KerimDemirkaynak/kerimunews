@@ -1,5 +1,75 @@
 [
     {
+        "id": "23e3911bba",
+        "kategori": "Anime",
+        "baslik": "Hatsune Miku, Spicy Nissin Noodles iş birliği için Tayland'a geri dönüyor.",
+        "ozet": "En yeni video, \"GEKI\" (aşırı) eriştelerin tanıtımını yapıyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGL/youtube/0GsowuuIuE8.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-06/hatsune-miku-retuns-to-thailand-for-spicy-nissin-noodles-collaboration/.244394"
+    },
+    {
+        "id": "68a2c326ce",
+        "kategori": "Anime",
+        "baslik": "Takara Tomy, 2 adet Zoids animesini daha fazla ülkede İngilizce altyazı desteğiyle yayınlıyor.",
+        "ozet": "Zoids: Chaotic Century ve Zoids New Century/Zero; Amerika Birleşik Devletleri, Kanada, Meksika, Avustralya ve Yeni Zelanda'da izlenebilir durumda....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/news.9/236141/zoids.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-06/takara-tomy-streams-2-zoids-anime-with-english-subtitles-in-more-countries/.244535"
+    },
+    {
+        "id": "609c09b801",
+        "kategori": "Anime",
+        "baslik": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Anime Dizisine Uyarlanıyor",
+        "ozet": "Umetarō Aoi’nin nişanlı şövalye ve birlikte peri evleri inşa eden eksantrik prensesin hikayesi....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.10/244536/umetaroaoi-illust.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536"
+    },
+    {
+        "id": "73aa36bbdf",
+        "kategori": "Anime",
+        "baslik": "Tüm Zamanların En İyi 10 '80s Anime Serisi, Kesin Sıralaması",
+        "ozet": "Seksenli yılların bu efsanevi animeleri, koca bir neslin tutkularını şekillendiren ve aradan geçen on yıllara rağmen günümüzdeki yeni yapımları etkilemeye devam eden klasikler haline geldi....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/legend-of-the-galactic-heroes-1988.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.cbr.com/best-80s-anime-series-ranked-list/"
+    },
+    {
+        "id": "acf991dbcd",
+        "kategori": "Anime",
+        "baslik": "Animal Crossing ile Frieren'ı buluşturan yeni huzur dolu fantastik RPG, Ocak 2027'de geliyor.",
+        "ozet": "Animal Crossing tarzı huzurlu deneyimlerin ve Frieren: Beyond Journey's End gibi yavaş tempolu fantastik destanların hayranları, yakında dört gözle bekleyecekleri yeni bir oyuna kavuşuyor....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/frieren-clasping-her-hands-together-in-the-frieren_-beyond-journey-s-end-manga-1.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.cbr.com/hawthorn-animal-crossing-frieren-cozy-fantasy-rpg-release-date/"
+    },
+    {
+        "id": "bab00b318d",
+        "kategori": "Anime",
+        "baslik": "2026 Yılının En Büyük 7 Anime Hayal Kırıklığı",
+        "ozet": "2026 yılı anime dünyası için büyük bir atılım yılı oldu ancak Hell Mode, Dead Account ve Red River gibi yapımlar tam bir hayal kırıklığı yarattı....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/fist-of-the-north-star-2026-kenshiro-explodes-with-power.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "7 Aralık 2026",
+        "link": "https://www.cbr.com/biggest-anime-letdowns-2026-list/"
+    },
+    {
+        "id": "f49d57d663",
+        "kategori": "Çizgi Film",
+        "baslik": "2027 Oscars Kısa Film Adayları: ‘When The Sea Was Calm’ Yönetmeni Mamuka Tkeshelashvili (ÖZEL ANİMATİK)",
+        "ozet": "Savaşla kesintiye uğrayan çocukluğun stop-motion bir portresi. Film yapımcısıyla gerçekleştirdiğimiz röportajı okuyabilir, özel animasyon testini ve orijinal animatiği izleyebilirsiniz....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Whe-the-Sea-Was-Calm.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "6 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html"
+    },
+    {
         "id": "f9e1b6420a",
         "kategori": "Anime",
         "baslik": "One Piece spinoff mini-animesi Chopper's için ikinci sezon onaylandı.",
