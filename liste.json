@@ -1,5 +1,65 @@
 [
     {
+        "id": "7547cb76f3",
+        "kategori": "Anime",
+        "baslik": "Naruto Mangası 2027 Yılında Weekly Shonen Jump'a Geri Dönüyor",
+        "ozet": "Naruto hayranlarının kutlama yapmak için her türlü hakları var; zira orijinal manganın, haftalık bölümler halinde yayımlanmak üzere Shueisha’nın Shonen Jump dergisine resmi olarak geri döneceği nihayet doğrulandı. Serinin orijinal yazarı Masashi Kishimoto, hem hikaye hem de çizim sürecinin başında olacak....",
+        "resim": "https://animehunch.com/wp-content/uploads/2026/09/Naruto-4.webp",
+        "kaynak": "AnimeHunch",
+        "tarih": "19 Aralık 2026",
+        "link": "https://animehunch.com/naruto-manga-returns-to-weekly-shonen-jump-in-2027/"
+    },
+    {
+        "id": "25fce2b1c5",
+        "kategori": "Anime",
+        "baslik": "My Hero Academia, Deku'nun One For All gücünü kaybetme hikayesini konu alan yeni bir film ile beyaz perdeye dönüyor.",
+        "ozet": "My Hero Academia serisi için yeni bir film, 19 Aralık 2026 tarihinde düzenlenen Jump Festa 2027 Super Stage RED panelinde duyuruldu. Seri kapsamında izleyiciyle buluşacak beşinci sinema filmi olma özelliğini taşıyan bu proje, önceki dört yapımda kullanılan \"THE MOVIE\" alt başlığını artık içermiyor....",
+        "resim": "https://animehunch.com/wp-content/uploads/2025/06/MHA-final-season.jpg",
+        "kaynak": "AnimeHunch",
+        "tarih": "19 Aralık 2026",
+        "link": "https://animehunch.com/my-hero-academia-gets-new-movie-telling-the-story-of-deku-losing-one-for-all/"
+    },
+    {
+        "id": "f5b08b5aba",
+        "kategori": "Anime",
+        "baslik": "Kagurabachi Animesi; Yayın Tarihini, Fragmanını ve Sojo’nun Seslendirmenini Duyurdu",
+        "ozet": "Kagurabachi animesinin prömiyer tarihi resmî olarak açıklandı. Büyük bir merakla beklenen bu uyarlama, 3 Nisan 2027 tarihinde izleyicilerle buluşacak. Duyuruyla birlikte animenin ilk tanıtım videosu ve ana görseli de paylaşıldı....",
+        "resim": "https://animehunch.com/wp-content/uploads/2026/12/Kagurabachi-anime-KV.jpg",
+        "kaynak": "AnimeHunch",
+        "tarih": "19 Aralık 2026",
+        "link": "https://animehunch.com/kagurabachi-anime-reveals-release-date-trailer-sojos-voice-actor/"
+    },
+    {
+        "id": "c7e2390f41",
+        "kategori": "Anime",
+        "baslik": "Chainsaw Man, Yeni Fragmanıyla 2027 Yaz Döneminde Geri Döneceğini Resmen Doğruladı",
+        "ozet": "Resmileşti: Chainsaw Man'in Assassins Arc'ı sadece bir başlangıç. Chainsaw Man Season 2, iki sezonluk (cour) bir yapım olacak ve ilk bölümü 2027 yılında yayınlanacak....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/3e8d0f4b-34fa-4c6a-820b-22f14d113f58.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "20 Aralık 2026",
+        "link": "https://www.cbr.com/chainsaw-man-assassin-arc-summer-2027-release-trailer/"
+    },
+    {
+        "id": "bc53de7e77",
+        "kategori": "Anime",
+        "baslik": "Solo Leveling Gibi Daha İyi Güç Sistemlerine Sahip 7 Başyapıt Anime",
+        "ozet": "Solo Leveling'in güç sistemi, Hunter x Hunter ve Lord of Mysteries gibi serilerin çözdüğü bariz eksikliklere sahip....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-24-at-13-08-55-solo-leveling-season-2-arise-from-the-shadow-don-t-look-down-on-my-guys-watch-on-crunchyroll-1.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "20 Aralık 2026",
+        "link": "https://www.cbr.com/anime-like-solo-leveling-better-power-system/"
+    },
+    {
+        "id": "fb69d85863",
+        "kategori": "Anime",
+        "baslik": "Yu Yu Hakusho Gibi Turnuva Arklarına Sahip 7 Anime",
+        "ozet": "Yu Yu Hakusho'nun en parlak özelliklerinden biri her zaman serideki turnuva arkları olmuştur; bu animeler de aynı heyecanın hakkını veriyor....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/yusuke-laughs-at-koenma-in-yu-yu-hakusho-4.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "20 Aralık 2026",
+        "link": "https://www.cbr.com/anime-tournament-arcs-like-yu-yu-hakusho/"
+    },
+    {
         "id": "d946cf488d",
         "kategori": "Anime",
         "baslik": "Attack on Titan’ın Live-Action Filmi, Oscar Adayı Yönetmen ile 8 Yıl Sonra Yeniden Gündemde",
