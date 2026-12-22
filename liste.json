@@ -1,5 +1,115 @@
 [
     {
+        "id": "5f178025ef",
+        "kategori": "Anime",
+        "baslik": "Hatsune Miku'nun 'Eşi', Japon İmparatoru'ndan Onur Madalyası Aldı",
+        "ozet": "Akihiko Kondo, Sapporo'ya 5.000.039 yen (yaklaşık 31.000 ABD doları) bağışta bulundu....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF6/cms/interest.3/245092/kondo-akihiko-medal-of-honor-dec-2026.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092"
+    },
+    {
+        "id": "cbcbb12a92",
+        "kategori": "Anime",
+        "baslik": "Madoka Kashihara'nın Monthly Trilemma mangası sona eriyor; serinin yazarı ise Roku Tachibana.",
+        "ozet": "Final cildi 18 Şubat'ta raflardaki yerini alıyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/245066/71yzzgeetql.sl1200.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066"
+    },
+    {
+        "id": "9d0c90bac0",
+        "kategori": "Anime",
+        "baslik": "Kuzushiro'nun sağlık sorunları nedeniyle The Moon on a Rainy Night ve A Mangaka's Weirdly Wonderful Workplace mangaları ara veriyor.",
+        "ozet": "Her iki manga da şubat ayında geri dönmeyi planlıyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315g41/cms/news.10/245070/amayo.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070"
+    },
+    {
+        "id": "c96bdc4c56",
+        "kategori": "Anime",
+        "baslik": "Tüm Zamanların En İyi 10 Anime Rekabeti, Sıralaması",
+        "ozet": "Anime dünyası, Naruto ve Sasuke arasındaki gibi her iki karakterin de en iyi yanlarını ortaya çıkaran muhteşem rekabetlerle dolu....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/naruto-and-sasuke-s-hospital-fight-in-naruto-1.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.cbr.com/greatest-anime-rivalries-all-time-ranked-list/"
+    },
+    {
+        "id": "39e0a27027",
+        "kategori": "Anime",
+        "baslik": "Cyberpunk, yeni 599 dolarlık ürünüyle Night City teknolojisini resmen hayata geçiriyor.",
+        "ozet": "Cyberpunk 2077 hayranları, yüksek teknolojili bir yapım sayesinde artık evlerinin konforundan ayrılmadan Night City'ye her zamankinden daha yakın olabilecekler....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/cyberpunk_edgerunners_season1_episode3_00_11_24_03-ezgif-com-avif-to-jpg-converter.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.cbr.com/cyberpunk-edgerunners-2-luma-cyber-glasses-release/"
+    },
+    {
+        "id": "49594c8062",
+        "kategori": "Anime",
+        "baslik": "Tüm Zamanların En Kötü 7 Komedi Animesi: Sıralı Liste",
+        "ozet": "Komedi, doğru yapılması zor bir türdür; ancak Eiken, Ladyspo ve The Irresponsible Galaxy Tylor gibi animeler gerçekten hayal kırıklığı yaratan birer felaket....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/inferno-cop-inferno-cop-rescues-damsel-in-distress.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.cbr.com/most-unwatchable-comedy-anime-all-time-ranked/"
+    },
+    {
+        "id": "c1a5780343",
+        "kategori": "Çizgi Film",
+        "baslik": "Oscar Kısa Liste Röportajları: Yönetmen Oscar Jacobson’ın ‘The Undying Pain Of Existence’ Filmindeki Favori Sahnesi (ÖZEL)",
+        "ozet": "Sinemacı, fiziksel komedi anını kişisel bir özgürlük ifadesine dönüştüren karmaşık ve soyut animasyonun detaylarını inceliyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/The-Undying-Pain-of-Existence.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "21 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/awards/oscar-jacobson-favorite-shot-the-undying-pain-of-existence-270919.html"
+    },
+    {
+        "id": "437e12b6f9",
+        "kategori": "Çizgi Film",
+        "baslik": "Cartoon Brew Yazarları 2026'nın En İyi Uzun Metrajlı Filmlerini, Dizilerini ve Kısa Filmlerini Seçiyor",
+        "ozet": "Büyük bütçeli stüdyo yapımlarından bağımsız festival keşiflerine ve YouTube orijinallerine kadar, 2026'nın en sevdiğimiz yeni yapımlarını ve onları nerede bulabileceğinizi sizlerle paylaşıyoruz....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/2026-Favorites.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "21 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/opinion/cartoon-brew-favorite-animated-features-series-shorts-270878.html"
+    },
+    {
+        "id": "5c9bb9a536",
+        "kategori": "Çizgi Film",
+        "baslik": "Jujutsu Kaisen ve One Piece Yönetmeni Yuji Tokuno, hayranlar yapay zeka ile uyarlamalar yapmaya devam ederse anime yapmayı bırakacağını açıkladı.",
+        "ozet": "\"Eğer bu sizi tatmin etmeye yetiyorsa, o zaman artık anime yapmayacağım,\" dedi kıdemli yönetmen, sosyal medyada yapay zeka tarafından oluşturulan manga uyarlamalarını paylaşan hayranlara....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Jujutsu-Kaisen.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "21 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/artificial-intelligence/director-yuji-tokuno-slams-genai-manga-adaptations-270905.html"
+    },
+    {
+        "id": "259737b9fd",
+        "kategori": "Çizgi Film",
+        "baslik": "‘Mog’s Bad Thing’in Yapımcıları ve Yönetmeni, Bu Noel’de Ekranlara Daha Fazla Tekir Hikâyesi Getirmeyi Anlatıyor",
+        "ozet": "\"Mog o kadar sevilesi ve eğlenceli bir karakter ki, filmi izledikten sonra nasıl olur da insan kendini mutlu hissetmez?\" — Yapımcı Camilla Deakin\n\nBAFTA adayı Mog’s Christmas’ın elde ettiği başarının ardından, Londra’nın beğenilen stüdyosu Lupus Films,...",
+        "resim": "",
+        "kaynak": "AnimationMagazine",
+        "tarih": "22 Aralık 2026",
+        "link": "https://www.animationmagazine.net/2026/12/mogs-bad-thing-producers-on-bringing-more-tabby-tidings-to-screens-this-christmas/"
+    },
+    {
+        "id": "4bb16d2d9c",
+        "kategori": "Çizgi Film",
+        "baslik": "‘Bob’s Burgers,’ ‘Family Guy’ ve ‘American Dad!’ Şubat Ayında FOX Ekranlarına Dönüyor",
+        "ozet": "FOX bugün, “Animation Domination” favorilerinin sezon prömiyerleri de dahil olmak üzere 2027 Kış dönemi için yeni yayın tarihlerini duyurdu. 21 Şubat Pazar günü, Family Guy 25. sezon prömiyeri ile yeni “Animation Domination” yayın akışını başlatacak (20:00–20:30 ET)....",
+        "resim": "",
+        "kaynak": "AnimationMagazine",
+        "tarih": "21 Aralık 2026",
+        "link": "https://www.animationmagazine.net/2026/12/bobs-burgers-family-guy-american-dad-set-feb-premieres-on-fox/"
+    },
+    {
         "id": "b8960a2de1",
         "kategori": "Anime",
         "baslik": "2000'lerin En İyi 10 Animesi, Kesin Sıralamasıyla",
