@@ -1,5 +1,85 @@
 [
     {
+        "id": "5887b8a771",
+        "kategori": "Anime",
+        "baslik": "Moriarty the Patriot mangası 1 sayılık ara veriyor.",
+        "ozet": "Seri, 4 Şubat'ta geri dönüyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK2/cms/news.7/212945/moriarty.jpg.png.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303"
+    },
+    {
+        "id": "8679ed90cc",
+        "kategori": "Anime",
+        "baslik": "The Happiest In The World! Manga serisi gelecek bölümle final yapıyor.",
+        "ozet": "Dizi 26 Ocak tarihinde yayın hayatına başladı....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gU1/cms/news.10/245308/71f4jdg1e4l.sl1200.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308"
+    },
+    {
+        "id": "9eab7d31d3",
+        "kategori": "Anime",
+        "baslik": "Heavenly Delusion mangası final arkına giriş yapıyor.",
+        "ozet": "Manga bir sayı ara veriyor, Şubat 2027'de geri dönüyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ5/cms/news.10/245189/heavenlydelusion.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189"
+    },
+    {
+        "id": "fb29e482e7",
+        "kategori": "Anime",
+        "baslik": "Solo Leveling, 70'ten fazla sanatçının katkılarıyla hazırlanan yeni 2027 anime fragmanına kavuştu.",
+        "ozet": "Solo Leveling'in Double Dungeon arkında yer alan Sung Jinwoo ve Architect arasındaki destansı savaşı hayata geçirmek için dünyanın dört bir yanından 70'i aşkın sanatçıdan oluşan bir ekip görev aldı....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/82229019-3df2-4e1a-8359-e97ac70803f4.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.cbr.com/solo-leveling-return-to-the-double-dungeon-trailer-release/"
+    },
+    {
+        "id": "db73afbac2",
+        "kategori": "Anime",
+        "baslik": "4 Yıl Önce, Netflix'in En İyi Bilim Kurgu Başyapıtı Öyle Bir Zirveye Ulaştı Ki O Günden Beri Her Şey Düşüşte",
+        "ozet": "Netflix'teki en iyi bilim kurgu dizisi, dört yıl geçmesine rağmen henüz zirvedeki yerini kimseye kaptırmadı....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/hi-res-netflix-logo.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.cbr.com/netflix-cyberpunk-edgerunners-best-sci-fi-anime-ever/"
+    },
+    {
+        "id": "a2ec731fb6",
+        "kategori": "Anime",
+        "baslik": "Naruto Evrenindeki En Güçlü 5 Yeni Nesil Ninja, Sıralamasıyla",
+        "ozet": "Boruto evrenindeki bazı yeni nesil ninjalar, şimdiden Naruto serisinin en güçlü karakterlerini geride bıraktı....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/boruto-sarada-and-mitsuki-flying-through-the-sky-with-naruto-on-the-side.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "29 Aralık 2026",
+        "link": "https://www.cbr.com/strongest-new-gen-ninjas-in-naruto-ranked-list/"
+    },
+    {
+        "id": "8656f08f29",
+        "kategori": "Çizgi Film",
+        "baslik": "Oscar Kısa Listesi Röportajları: Yönetmenler Paulo Garcia ve Natalia Gouvea’nın ‘18 Months’ Filmindeki Favori Sahnesi (ÖZEL)",
+        "ozet": "Yapımcılar, hayat değiştiren bir kararın verdiği bunaltıcı ağırlığı yansıtmak adına birden fazla animasyon tekniğini birleştiren iddialı bir mahkeme sahnesinin detaylarını paylaştı....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/18-Months.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "28 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/awards/paulo-garcia-natalia-gouvea-favorite-shot-18-months-271202.html"
+    },
+    {
+        "id": "250d7722ff",
+        "kategori": "Çizgi Film",
+        "baslik": "Animasyon Sektörü Son On Yılın En Düşük Noel Gişesini Yaşadı",
+        "ozet": "'The Angry Birds Movie 3' ve 'Hexed', 275 milyon dolarlık Noel dönemi iç piyasa gişe hasılatının yalnızca %3,9'unu oluşturarak animasyon dünyasında son on yılın en düşük seviyesine geriledi....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Box-Office-W52.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "28 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/box-office-report/animation-christmas-box-office-market-share-decade-low-271195.html"
+    },
+    {
         "id": "08a4cd16ff",
         "kategori": "Anime",
         "baslik": "Anime Dünyasının Dört Bir Yanından 2026 Noel Kutlaması, 15. Bölüm",
