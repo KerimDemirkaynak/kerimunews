@@ -1,5 +1,95 @@
 [
     {
+        "id": "5875a6a6aa",
+        "kategori": "Anime",
+        "baslik": "Yaiba: Samurai Legend, International Space Station’da boy gösteriyor",
+        "ozet": "Serinin yaratıcısı Gosho Aoyama, uzaydan tebrik mesajı gönderdi....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245350/yaiba-iss-2026-01.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350"
+    },
+    {
+        "id": "4fa21e4555",
+        "kategori": "Anime",
+        "baslik": "Kuzey Amerika Anime ve Manga Çıkışları, 27 Aralık-2 Ocak",
+        "ozet": "A Couple Drifting in the Wind, Ichi the Killer manga serisi için yeni bir uyarlama yolda....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ3/herald/204326/couple-drifitng-in-the-wind.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "30 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310"
+    },
+    {
+        "id": "ba3a867a13",
+        "kategori": "Anime",
+        "baslik": "Kazuki Amamiya'nın kaleme aldığı Himitsu no Seishun wa Yoru no Gakkō de isimli Light Novel serisi manga uyarlamasına kavuşuyor.",
+        "ozet": "Gomachi Yamada'nın manga uyarlaması 19 Ocak'ta izleyiciyle buluşuyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/news.10/245354/hamkde6baaagzo5.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "30 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354"
+    },
+    {
+        "id": "d8d0f8e5c6",
+        "kategori": "Anime",
+        "baslik": "One Piece serisinden Gear 5 Luffy, resmi bir NBA iş birliği kapsamında yeni Los Angeles Lakers ürünüyle hayranların karşısına çıkıyor.",
+        "ozet": "One Piece serisinden Luffy, Wilson'ın Straw Hats ve Los Angeles Lakers'tan ilham alarak tasarladığı yepyeni basketbol topuyla sahaya inmeye hazırlanıyor....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/luffy.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.cbr.com/one-pieces-gear-5-luffy-nba-basketball-international-release/"
+    },
+    {
+        "id": "4a1db7fbd8",
+        "kategori": "Anime",
+        "baslik": "Pokémon Gibi Ama Ondan Daha İyi 10 Anime",
+        "ozet": "Pokémon gelmiş geçmiş en ikonik animelerden biri, ancak bu formülü çok daha iyi uygulayan pek çok başka seri mevcut....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-22-at-21-58-24-pokemon-ash-loss-vs-ritchie-jpg-jpeg-image-1200-x-675-pixels-1.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.cbr.com/best-anime-like-pokemon-but-better/"
+    },
+    {
+        "id": "3bf7409e43",
+        "kategori": "Anime",
+        "baslik": "Dragon Ball Z Gibi Olan Ama Ondan Daha İyi 10 Anime",
+        "ozet": "Dragon Ball Z olmasaydı günümüzdeki birçok modern anime mümkün olmazdı; ancak bu yapımların Dragon Ball Z'nin başarabildiğinden çok daha iyisini yapıyor olması, her şeyi özetlemeye yetiyor....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/super-saiyan-goku-in-dragon-ball-z.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.cbr.com/anime-like-dragon-ball-z-but-better/"
+    },
+    {
+        "id": "e955fc2af9",
+        "kategori": "Çizgi Film",
+        "baslik": "Anma: 2026 Yılında Kaybettiğimiz Animasyon İsimlerini Hatırlarken",
+        "ozet": "2026 yılında kaybettiğimiz; dünya animasyon camiasına değer katan film yapımcılarını, animatörleri, seslendirme sanatçılarını, eğitimcileri ve teknik yenilikçileri saygıyla anıyoruz....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/RIP-2026.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "30 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/rip/in-memoriam-animation-figures-we-lost-271299.html"
+    },
+    {
+        "id": "7b947ab62e",
+        "kategori": "Çizgi Film",
+        "baslik": "Oscar Kısa Listesi Röportajları: Yönetmen Alice Guimarães’in 'Because Today Is Saturday' Adlı Yapımdaki Favori Sahnesi (ÖZEL HABER)",
+        "ozet": "Film yapımcısı, ekran dışı aksiyonun, incelikli karakter animasyonunun ve minimalist ses tasarımının, büyük ölçüde durağan bir çekimde duygusal gerilimi nasıl diri tuttuğunu anlatıyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Because-Today-is-Saturday.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "30 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/awards/alice-guimaraes-favorite-shot-because-today-is-saturday-exclusive-271289.html"
+    },
+    {
+        "id": "a90a9aabe3",
+        "kategori": "Çizgi Film",
+        "baslik": "2026 Uzun Metraj Animasyon Yılı Değerlendirmesi: Dağıtımın Kazananları ve Kaybedenleri",
+        "ozet": "Milyar dolarlık devasa serilerden bağımsız yapımlardaki büyük başarılara ve hayal kırıklığı yaratan yüksek bütçeli projelere kadar, 2026 yılının animasyon dünyasındaki en büyük dağıtım kazananlarına ve kaybedenlerine yakından bakıyoruz....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/2026-Distribution.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "30 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/distribution/feature-animation-distribution-winners-and-losers-271283.html"
+    },
+    {
         "id": "c1651dbf2c",
         "kategori": "Anime",
         "baslik": "Werwulf yönetmeni Robert Eggers, bestecisinin Berserk adaptasyonunu yönetmesi için can attığını açıkladı.",
