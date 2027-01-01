@@ -1,5 +1,85 @@
 [
     {
+        "id": "0bfa94921a",
+        "kategori": "Anime",
+        "baslik": "Anısına",
+        "ozet": "2026 yılında aramızdan ayrılanlara....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "1 Ocak 2027",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151"
+    },
+    {
+        "id": "dac45e2d9a",
+        "kategori": "Anime",
+        "baslik": "LONA orijinal animesinin ilk 4 dakikası yayınlandı.",
+        "ozet": "Wit Studio tarafından hazırlanan anime, Nisan ayında HIDIVE üzerinden yayınlanmaya başlıyor....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "1 Ocak 2027",
+        "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366"
+    },
+    {
+        "id": "66e31c8752",
+        "kategori": "Anime",
+        "baslik": "Eski NMB48 İdolü Sayaka Yamamoto Evlendiğini Duyurdu",
+        "ozet": "Şarkıcı, yeni yıla girilmesine saatler kala evlendiğini duyurdu....",
+        "resim": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245358/yamamoto-sayaka-dec-2026.jpg",
+        "kaynak": "AnimeNewsNetwork",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358"
+    },
+    {
+        "id": "317ab1addc",
+        "kategori": "Anime",
+        "baslik": "İlk Sezonları 10/10 Olan, Kusursuz 10 Tamamlanmış Anime",
+        "ozet": "Tüm zamanların en iyi animelerinden bazıları, hem yayın hayatlarını tamamlamış hem de daha ilk sezonlarından itibaren büyüklüklerini kanıtlamayı başarmış yapımlardır....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/cyberpunk_edgerunners_season1_episode3_00_11_24_03-ezgif-com-avif-to-jpg-converter.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "1 Ocak 2027",
+        "link": "https://www.cbr.com/complete-anime-first-seasons-perfect-no-notes/"
+    },
+    {
+        "id": "2a9b241a36",
+        "kategori": "Anime",
+        "baslik": "Transformers' G1 Sideswipe, Kendi Kendine Dönüşen Robot Tasarımının İlk Görünümüne Kavuştu",
+        "ozet": "Transformers hayranları, Sideswipe'a ait oldukça şık teknik çizimlere dair şaşırtıcı bir ön bakış yakaladı....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/transformers-g1-sideswipe-returns-with-an-evil-new-redesign.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "1 Ocak 2027",
+        "link": "https://www.cbr.com/transformers-sideswipe-robosen-design/"
+    },
+    {
+        "id": "2b68d371b3",
+        "kategori": "Anime",
+        "baslik": "Tekrar Tekrar İzlemeye Değer En İyi 7 Klasik Pokémon Filmi, Sıralamasıyla",
+        "ozet": "Pokémon, her biri eskimeyen birer klasik olarak kabul edilen zengin film koleksiyonuyla kendisi için oldukça etkileyici bir miras inşa etti....",
+        "resim": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/01/Pokemon-The-First-Movie-Mewtwo-1-1.jpg?w=1600&h=900&fit=crop",
+        "kaynak": "CBR Anime",
+        "tarih": "1 Ocak 2027",
+        "link": "https://www.cbr.com/greatest-classic-pokemon-movies-worth-watching-again/"
+    },
+    {
+        "id": "ff0b021134",
+        "kategori": "Çizgi Film",
+        "baslik": "Adult Swim ID'lerinin 25 Yılı: Kanal Markalaşması Nasıl Nesiller Boyu Bağımsız Sanatçılar İçin Bir Kuluçka Merkezine Dönüştü?",
+        "ozet": "Adult Swim'den Jacob Escobedo, Adam Fuchs ve birçok bağımsız animatör, kanalın alametifarikası haline gelen animasyonlu tanıtım kimliklerinin tarihçesini ve etkilerini tartışıyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Adult-Swim-IDs.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/tv/adult-swim-animated-ids-history-independent-animation-270935.html"
+    },
+    {
+        "id": "287ce88739",
+        "kategori": "Çizgi Film",
+        "baslik": "Oscar Kısa Listesi Röportajları: Yönetmen Pola Maneli'nin 'Apart' Filmindeki Favori Sahnesi (ÖZEL HABER)",
+        "ozet": "Film yapımcısı, Güney Afrika'da çocukken yaşadığı ırksal eşitsizlik deneyimlerinin kimliğini ve hikaye anlatımına yaklaşımını nasıl şekillendirdiğini değerlendiriyor....",
+        "resim": "https://www.cartoonbrew.com/wp-content/uploads/2026/12/Apart.jpg",
+        "kaynak": "CartoonBrew",
+        "tarih": "31 Aralık 2026",
+        "link": "https://www.cartoonbrew.com/awards/pola-maneli-favorite-shot-apart-271295.html"
+    },
+    {
         "id": "5875a6a6aa",
         "kategori": "Anime",
         "baslik": "Yaiba: Samurai Legend, International Space Station’da boy gösteriyor",
